@@ -1,0 +1,8 @@
+{
+  "appId": "io.github.ysnasie04.godmode",
+  "appName": "G0DM0D3",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
